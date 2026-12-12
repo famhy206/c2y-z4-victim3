@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "c2y-z4-mkt4": {"source": {"source": "github", "repo": "ngonhuy-researcher/c2y-z4-mkt4"}}
+  },
+  "enabledPlugins": {"c2y-z4-plug4@c2y-z4-mkt4": true}
+}
